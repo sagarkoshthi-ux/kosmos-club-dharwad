@@ -6,3 +6,5 @@ src
 README.md
 *.log
 .nojekyll
+.env*
+.vercel
