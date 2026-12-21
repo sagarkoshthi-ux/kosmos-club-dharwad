@@ -174,7 +174,7 @@ export function page(p) {
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${p.title}</title>
 <meta name="description" content="${desc}">
-<meta name="theme-color" content="#17402F">
+<meta name="theme-color" content="#13294B">
 <meta property="og:type" content="website">
 <meta property="og:title" content="${p.title}">
 <meta property="og:description" content="${desc}">
@@ -229,7 +229,7 @@ export function enquiryForm(id = 'enquire', preset = 'membership') {
 </div>`;
 }
 
-export function ctaBand({ en, kn, primary, secondary, tone = 'on-green' }) {
+export function ctaBand({ en, kn, primary, secondary, tone = 'on-navy' }) {
   return `
 <section class="sheet mt-l"><div class="panel ${tone}">
   <div class="cta-band">

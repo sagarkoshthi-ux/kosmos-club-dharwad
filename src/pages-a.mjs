@@ -110,7 +110,7 @@ export const home = () => page({
   </div>
 </section>
 
-<section class="sheet"><div class="panel on-green sec">
+<section class="sheet"><div class="panel on-navy sec">
   <div class="wrap">
     ${marker('D', 'Why join', 'ಏಕೆ ಸೇರಬೇಕು')}
     <h2 data-split class="maxw-m">${t('Four good reasons to <em>belong</em> here.', 'ಇಲ್ಲಿ <em>ಸೇರಲು</em> ನಾಲ್ಕು ಕಾರಣಗಳು.')}</h2>
@@ -192,7 +192,7 @@ ${pageHero({ en: 'A century of play in Dharwad.', kn: 'ಧಾರವಾಡದಲ�
         <p class="muted" data-reveal>${tbc('Confirm the spelling of the founder’s name and add a short biography: who he was, and why the club was started.', 'ಸಂಸ್ಥಾಪಕರ ಹೆಸರಿನ ಕಾಗುಣಿತ ಖಚಿತಪಡಿಸಿ ಮತ್ತು ಕಿರು ಪರಿಚಯ ಸೇರಿಸಿ.')}</p>
       </div>
       <div class="span-5" data-reveal>
-        <div class="card" style="background:var(--green);color:var(--cream);text-align:center;padding:40px 28px;border:0">
+        <div class="card" style="background:var(--navy);color:var(--cream);text-align:center;padding:40px 28px;border:0">
           <img src="assets/logo/kosmos-seal-cream.svg" alt="" width="220" height="220" style="width:220px;margin-inline:auto">
           <h3 class="mt-m">${t('Rao Bahadur Gopal Anantagiri', 'ರಾವ್ ಬಹದ್ದೂರ್ ಗೋಪಾಲ ಅನಂತಗಿರಿ')}</h3>
           <p class="muted mt-s">${t('The inspiration behind the club', 'ಕ್ಲಬ್‌ನ ಪ್ರೇರಣೆ')}</p>
@@ -232,7 +232,7 @@ ${pageHero({ en: 'A century of play in Dharwad.', kn: 'ಧಾರವಾಡದಲ�
   </div>
 </section>
 
-<section class="sheet"><div class="panel on-green sec">
+<section class="sheet"><div class="panel on-navy sec">
   <div class="wrap center">
     ${marker('D', 'What the club stands for', 'ಕ್ಲಬ್‌ನ ಮೌಲ್ಯಗಳು')}
     <p class="quote" style="max-width:24ch;margin-inline:auto" data-reveal>${tbc('Two or three lines from the committee on what Kosmos Club stands for.', 'ಕಾಸ್ಮಸ್ ಕ್ಲಬ್‌ನ ಮೌಲ್ಯಗಳ ಬಗ್ಗೆ ಆಡಳಿತ ಮಂಡಳಿಯ ಎರಡು-ಮೂರು ಸಾಲುಗಳು.')}</p>
@@ -316,7 +316,7 @@ export const committeePage = () => page({
   </div>
 </section>
 
-<section class="sheet"><div class="panel on-green sec">
+<section class="sheet"><div class="panel on-navy sec">
   <div class="wrap grid g-12" style="align-items:center">
     <div class="span-7"><h2 data-split>${t('Write to the office, not to committee members’ phones.', 'ಆಡಳಿತ ಮಂಡಳಿ ಸದಸ್ಯರ ಫೋನ್‌ಗೆ ಅಲ್ಲ, ಕಚೇರಿಗೆ ಬರೆಯಿರಿ.')}</h2></div>
     <div class="span-5" data-reveal>
@@ -437,7 +437,7 @@ ${pageHero({ en: 'Table tennis at Kosmos Club.', kn: 'ಕಾಸ್ಮಸ್ ಕ�
   </div>
 </section>
 
-<section class="sheet" id="enquire"><div class="panel on-green sec">
+<section class="sheet" id="enquire"><div class="panel on-navy sec">
   <div class="wrap grid g-12">
     <div class="span-5">
       ${marker('G', 'Enquiry', 'ವಿಚಾರಣೆ')}

@@ -126,7 +126,7 @@ ${pageHero({ en: 'Become a member of Kosmos Club.', kn: 'ಕಾಸ್ಮಸ್ �
   </div>
 </section>
 
-<section class="sheet" id="enquire"><div class="panel on-green sec">
+<section class="sheet" id="enquire"><div class="panel on-navy sec">
   <div class="wrap grid g-12">
     <div class="span-5">
       ${marker('D', 'Enquiry form', 'ವಿಚಾರಣಾ ನಮೂನೆ')}
@@ -361,7 +361,7 @@ ${pageHero({ en: 'Call, message or visit.', kn: 'ಕರೆ ಮಾಡಿ, ಸಂ�
   </div>
 </section>
 
-<section class="sheet" id="enquire"><div class="panel on-green sec">
+<section class="sheet" id="enquire"><div class="panel on-navy sec">
   <div class="wrap grid g-12">
     <div class="span-5">
       ${marker('D', 'Enquiry', 'ವಿಚಾರಣೆ')}
