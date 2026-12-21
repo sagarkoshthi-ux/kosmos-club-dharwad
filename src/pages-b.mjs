@@ -40,7 +40,7 @@ ${pageHero({ en: 'Everything a member can use.', kn: 'ಸದಸ್ಯರು ಬ�
   </div>
 </section>
 
-<section class="sheet"><div class="panel on-sand sec">
+<section class="sheet"><div class="panel on-gray sec">
   <div class="wrap grid g-12">
     <div class="span-5">
       ${marker('B', 'House rules', 'ಕ್ಲಬ್ ನಿಯಮಗಳು')}
@@ -82,7 +82,7 @@ ${pageHero({ en: 'Become a member of Kosmos Club.', kn: 'ಕಾಸ್ಮಸ್ �
   </div>
 </section>
 
-<section class="sec on-paper">
+<section class="sec on-gray">
   <div class="wrap grid g-12">
     <div class="span-5">
       ${marker('B', 'Who can join', 'ಯಾರು ಸೇರಬಹುದು')}
@@ -126,7 +126,7 @@ ${pageHero({ en: 'Become a member of Kosmos Club.', kn: 'ಕಾಸ್ಮಸ್ �
   </div>
 </section>
 
-<section class="sheet" id="enquire"><div class="panel on-navy sec">
+<section class="sheet" id="enquire"><div class="panel on-gray sec">
   <div class="wrap grid g-12">
     <div class="span-5">
       ${marker('D', 'Enquiry form', 'ವಿಚಾರಣಾ ನಮೂನೆ')}
@@ -134,7 +134,7 @@ ${pageHero({ en: 'Become a member of Kosmos Club.', kn: 'ಕಾಸ್ಮಸ್ �
       <p class="lead mt-m muted" data-reveal>${t('It takes a minute. The office replies by phone.', 'ಒಂದು ನಿಮಿಷ ಸಾಕು. ಕಚೇರಿ ಫೋನ್ ಮೂಲಕ ಉತ್ತರಿಸುತ್ತದೆ.')}</p>
       <div class="frame ratio-43 mt-m" data-clip>${img('k-league.jpg', 'Members watching a league match together')}</div>
     </div>
-    <div class="span-7"><div class="card" style="background:var(--cream);color:var(--ink)">${enquiryForm('m', 'membership')}</div></div>
+    <div class="span-7"><div class="card" style="background:#fff">${enquiryForm('m', 'membership')}</div></div>
   </div>
 </div></section>
 `,
@@ -163,15 +163,15 @@ ${pageHero({ en: 'Events and results.', kn: 'ಕಾರ್ಯಕ್ರಮಗಳ�
   </div>
 </section>
 
-<section class="sheet" id="league"><div class="panel on-blue sec">
+<section class="sheet" id="league"><div class="panel on-gray sec">
   <div class="wrap grid g-12" style="align-items:center">
     <div class="span-6">
       ${marker('B', 'Weekly league', 'ವಾರದ ಲೀಗ್')}
-      <div class="tl-card__year" style="color:var(--white);font-size:clamp(5rem,12vw,10rem)" data-reveal><span data-count="72">72</span><em style="font-size:.4em">nd</em></div>
+      <div class="tl-card__year" style="font-size:clamp(5rem,12vw,10rem);font-weight:600;letter-spacing:-.05em" data-reveal><span data-count="72">72</span><em style="font-size:.4em">nd</em></div>
       <h2 class="mt-s" data-split>${t('Weekly table tennis league', 'ವಾರದ ಟೇಬಲ್ ಟೆನಿಸ್ ಲೀಗ್')}</h2>
       <p class="lead mt-s" data-reveal>${t('Saturday, 4 July 2026', 'ಶನಿವಾರ, 4 ಜುಲೈ 2026')}</p>
-      <dl class="ilist mt-m" data-reveal style="border-color:var(--line-on-dark)">
-        ${[['Winner', 'ವಿಜೇತ'], ['Runner-up', 'ರನ್ನರ್‌ಅಪ್'], ['Semi-finalists', 'ಸೆಮಿಫೈನಲಿಸ್ಟ್‌ಗಳು']].map(([a, b]) => `<div style="border-color:var(--line-on-dark)"><dt>${t(a, b)}</dt><dd>${tbc('Name', 'ಹೆಸರು')}</dd></div>`).join('')}
+      <dl class="ilist mt-m" data-reveal>
+        ${[['Winner', 'ವಿಜೇತ'], ['Runner-up', 'ರನ್ನರ್‌ಅಪ್'], ['Semi-finalists', 'ಸೆಮಿಫೈನಲಿಸ್ಟ್‌ಗಳು']].map(([a, b]) => `<div><dt>${t(a, b)}</dt><dd>${tbc('Name', 'ಹೆಸರು')}</dd></div>`).join('')}
       </dl>
     </div>
     <div class="span-6 frame ratio-45" data-clip>${img('tt-rally.jpg', 'A player hits a forehand during the weekly league')}<span class="chip">${t('League photo', 'ಲೀಗ್ ಚಿತ್ರ')}</span></div>
@@ -212,7 +212,7 @@ ${pageHero({ en: 'Events and results.', kn: 'ಕಾರ್ಯಕ್ರಮಗಳ�
   </div>
 </section>
 
-<section class="sheet" id="centenary"><div class="panel on-ink sec">
+<section class="sheet" id="centenary"><div class="panel on-white sec">
   <div class="wrap">
     ${marker('D', 'Club life', 'ಕ್ಲಬ್ ಜೀವನ')}
     <h2 data-split class="maxw-m">${t('Festivals, music and a hundredth birthday.', 'ಹಬ್ಬಗಳು, ಸಂಗೀತ ಮತ್ತು ನೂರನೇ ಹುಟ್ಟುಹಬ್ಬ.')}</h2>
@@ -344,7 +344,7 @@ ${pageHero({ en: 'Call, message or visit.', kn: 'ಕರೆ ಮಾಡಿ, ಸಂ�
   </div>
 </section>
 
-<section class="sheet"><div class="panel">
+<section class="sheet"><div class="panel wrap">
   <div class="map" data-reveal>
     <iframe title="Map showing Kosmos Club, Court Road, Dharwad" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=${encodeURIComponent(CLUB.mapsQuery)}&output=embed"></iframe>
   </div>
@@ -361,7 +361,7 @@ ${pageHero({ en: 'Call, message or visit.', kn: 'ಕರೆ ಮಾಡಿ, ಸಂ�
   </div>
 </section>
 
-<section class="sheet" id="enquire"><div class="panel on-navy sec">
+<section class="sheet" id="enquire"><div class="panel on-gray sec">
   <div class="wrap grid g-12">
     <div class="span-5">
       ${marker('D', 'Enquiry', 'ವಿಚಾರಣೆ')}
@@ -369,7 +369,7 @@ ${pageHero({ en: 'Call, message or visit.', kn: 'ಕರೆ ಮಾಡಿ, ಸಂ�
       <p class="lead mt-m muted" data-reveal>${t('Membership, training or events: one short form, and the office calls you back.', 'ಸದಸ್ಯತ್ವ, ತರಬೇತಿ ಅಥವಾ ಕಾರ್ಯಕ್ರಮ: ಒಂದು ಚಿಕ್ಕ ನಮೂನೆ, ಕಚೇರಿ ನಿಮಗೆ ಕರೆ ಮಾಡುತ್ತದೆ.')}</p>
       <div class="row mt-m">${btn(CLUB.phoneHref, CLUB.phoneDisplay, CLUB.phoneDisplay, { kind: 'btn--light', icon: I.phone })}</div>
     </div>
-    <div class="span-7"><div class="card" style="background:var(--cream);color:var(--ink)">${enquiryForm('c', 'membership')}</div></div>
+    <div class="span-7"><div class="card" style="background:#fff">${enquiryForm('c', 'membership')}</div></div>
   </div>
 </div></section>
 `,
@@ -392,7 +392,7 @@ export const privacy = () => page({
     ${[
       ['What we collect', 'ನಾವು ಸಂಗ್ರಹಿಸುವುದು', 'The enquiry forms ask for your name, phone number, area or city, what you are asking about and an optional message. The site sets no advertising or tracking cookies. It remembers your language choice in your own browser.', 'ವಿಚಾರಣಾ ನಮೂನೆಗಳು ನಿಮ್ಮ ಹೆಸರು, ದೂರವಾಣಿ ಸಂಖ್ಯೆ, ಪ್ರದೇಶ ಅಥವಾ ನಗರ, ವಿಚಾರಣೆಯ ವಿಷಯ ಮತ್ತು ಐಚ್ಛಿಕ ಸಂದೇಶವನ್ನು ಕೇಳುತ್ತವೆ. ಈ ತಾಣ ಜಾಹೀರಾತು ಅಥವಾ ಟ್ರ್ಯಾಕಿಂಗ್ ಕುಕೀಗಳನ್ನು ಬಳಸುವುದಿಲ್ಲ. ನಿಮ್ಮ ಭಾಷೆಯ ಆಯ್ಕೆಯನ್ನು ನಿಮ್ಮ ಬ್ರೌಸರ್‌ನಲ್ಲೇ ನೆನಪಿಡುತ್ತದೆ.'],
       ['Why', 'ಏಕೆ', 'Only to reply to your enquiry. We do not use your details for marketing and we do not sell or share them.', 'ನಿಮ್ಮ ವಿಚಾರಣೆಗೆ ಉತ್ತರಿಸಲು ಮಾತ್ರ. ನಿಮ್ಮ ವಿವರಗಳನ್ನು ಮಾರಾಟಕ್ಕೆ ಬಳಸುವುದಿಲ್ಲ, ಮಾರುವುದಿಲ್ಲ ಅಥವಾ ಹಂಚುವುದಿಲ್ಲ.'],
-      ['Who sees it', 'ಯಾರು ನೋಡುತ್ತಾರೆ', 'The club office and the committee member who answers enquiries.', 'ಕ್ಲಬ್ ಕಚೇರಿ ಮತ್ತು ವಿಚಾರಣೆಗಳಿಗೆ ಉತ್ತರಿಸುವ ಆಡಳಿತ ಮಂಡಳಿ ಸದಸ್ಯರು.'],
+      ['Who sees it', 'ಯಾರು ನೋಡುತ್ತಾರೆ', 'The club office and the committee member who answers enquiries. The form sends your details to the club office by email, through the website host (Vercel) and an email delivery service (Resend); they do not use them for anything else.', 'ಕ್ಲಬ್ ಕಚೇರಿ ಮತ್ತು ವಿಚಾರಣೆಗಳಿಗೆ ಉತ್ತರಿಸುವ ಆಡಳಿತ ಮಂಡಳಿ ಸದಸ್ಯರು. ಫಾರ್ಮ್ ನಿಮ್ಮ ವಿವರಗಳನ್ನು ವೆಬ್‌ಸೈಟ್ ಹೋಸ್ಟ್ (Vercel) ಮತ್ತು ಇಮೇಲ್ ಸೇವೆ (Resend) ಮೂಲಕ ಕ್ಲಬ್ ಕಚೇರಿಗೆ ಇಮೇಲ್ ಮಾಡುತ್ತದೆ; ಅವರು ಅವುಗಳನ್ನು ಬೇರೆ ಯಾವುದಕ್ಕೂ ಬಳಸುವುದಿಲ್ಲ.'],
       ['How long we keep it', 'ಎಷ್ಟು ಕಾಲ ಇಡುತ್ತೇವೆ', 'Until your enquiry is answered, then for no longer than the club needs it.', 'ನಿಮ್ಮ ವಿಚಾರಣೆಗೆ ಉತ್ತರಿಸುವವರೆಗೆ; ನಂತರ ಕ್ಲಬ್‌ಗೆ ಅಗತ್ಯವಿರುವಷ್ಟು ಕಾಲ ಮಾತ್ರ.'],
       ['Deleting your details', 'ನಿಮ್ಮ ವಿವರ ಅಳಿಸುವುದು', `Call the office on ${CLUB.phoneDisplay} and ask us to delete your enquiry. We will confirm when it is done.`, `ನಿಮ್ಮ ವಿಚಾರಣೆ ಅಳಿಸಲು ಕಚೇರಿಗೆ ${CLUB.phoneDisplay} ಗೆ ಕರೆ ಮಾಡಿ. ಅಳಿಸಿದ ನಂತರ ಖಚಿತಪಡಿಸುತ್ತೇವೆ.`],
     ].map(([a, b, c, d]) => `<div class="grid g-12" style="padding:28px 0;border-top:1px solid var(--line)" data-reveal><h2 class="span-4" style="font-size:1.5rem">${t(a, b)}</h2><p class="span-8 lead" style="margin:0">${t(c, d)}</p></div>`).join('')}

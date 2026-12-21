@@ -64,7 +64,7 @@ export function logo(kind, cls = '', label = 'Kosmos Club') {
 
 /* ---------- Building blocks ---------- */
 export const btn = (href, en, kn, { kind = '', icon = I.arrow, attrs = '' } = {}) =>
-  `<a class="btn ${kind}" href="${href}" data-magnetic ${attrs}>${t(en, kn)}<span class="ic">${icon}</span></a>`;
+  `<a class="btn ${kind}" href="${href}" ${attrs}>${t(en, kn)}<span class="ic">${icon}</span></a>`;
 export const marker = (letter, en, kn) => `<div class="marker"><b>${letter}</b>${t(en, kn)}</div>`;
 export const img = (file, alt, { cls = '', eager = false, w = 1600, h = 1067 } = {}) =>
   `<img src="assets/img/${file}" alt="${alt}" width="${w}" height="${h}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async" class="${cls}">`;
@@ -95,7 +95,7 @@ function header(page) {
     return `<a href="${n.href}" ${n.key === page.key ? 'aria-current="page"' : ''}>${t(n.en, n.kn)}</a>`;
   }).join('');
   return `
-<header class="header" data-tone="${page.tone || 'light'}">
+<header class="header">
   <div class="wrap"><div class="header__bar">
     <a class="brand" href="index.html" aria-label="Kosmos Club, home">${logo('horizontal', 'brand__full')}${logo('monogram', 'brand__mono')}</a>
     <nav class="nav" aria-label="Main">${links}</nav>
@@ -152,7 +152,6 @@ function footer() {
       </ul>
     </div>
   </div>
-  <div class="footer__giant" aria-hidden="true" data-reveal><span>K</span><span class="o">O</span><span>SMOS</span></div>
   <div class="footer__bar">
     <span>© <span data-year>2026</span> Kosmos Club, Dharwad · ${t('Est. 1924', '1924 ರಲ್ಲಿ ಸ್ಥಾಪನೆ')}</span>
     <span><a href="privacy.html">${t('Privacy policy', 'ಗೌಪ್ಯತೆ ನೀತಿ')}</a> · <a href="brand/index.html">${t('Brand guidelines', 'ಬ್ರ್ಯಾಂಡ್ ಮಾರ್ಗಸೂಚಿ')}</a></span>
@@ -168,13 +167,13 @@ function footer() {
 export function page(p) {
   const desc = p.description;
   return `<!DOCTYPE html>
-<html lang="en" data-lang="en" class="${p.loader ? '' : 'no-loader'}">
+<html lang="en" data-lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>${p.title}</title>
 <meta name="description" content="${desc}">
-<meta name="theme-color" content="#13294B">
+<meta name="theme-color" content="#FFFFFF">
 <meta property="og:type" content="website">
 <meta property="og:title" content="${p.title}">
 <meta property="og:description" content="${desc}">
@@ -182,21 +181,18 @@ export function page(p) {
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/logo/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..800,0..100,0..1;1,9..144,400..800,0..100,0..1&family=Noto+Sans+Kannada:wght@400..800&family=Noto+Serif+Kannada:wght@500..800&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Noto+Sans+Kannada:wght@400..700&display=swap">
 <link rel="stylesheet" href="assets/css/kosmos.css">
-<script>(function(){var d=document.documentElement;try{var l=localStorage.getItem('kosmos-lang');if(l)d.dataset.lang=l;if(sessionStorage.getItem('kosmos-seen'))d.classList.add('no-loader');}catch(e){}})();</script>
+<script>(function(){var d=document.documentElement;try{var l=localStorage.getItem('kosmos-lang');if(l)d.dataset.lang=l;}catch(e){}})();</script>
 ${p.head || ''}
 </head>
 <body class="page-${p.key}">
 <a class="skip" href="#main">${t('Skip to content', 'ವಿಷಯಕ್ಕೆ ಹೋಗಿ')}</a>
-${p.loader ? `<div class="loader" aria-hidden="true"><div class="loader__inner">${logo('monogram', '', '')}<div class="loader__year">1924</div><div class="loader__bar"><i></i></div></div></div>` : ''}
-<div class="curtain" aria-hidden="true">${logo('monogram', '', '')}</div>
 ${header(p)}
 <main id="main">
 ${p.body}
 </main>
 ${footer()}
-<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js" defer></script>
 <script src="assets/js/kosmos.js" defer></script>
 </body>
 </html>
@@ -207,7 +203,8 @@ ${footer()}
 export function enquiryForm(id = 'enquire', preset = 'membership') {
   const opt = (v, en, kn) => `<label><input type="radio" name="interest" value="${v}" ${v === preset ? 'checked' : ''}><span>${t(en, kn)}</span></label>`;
   return `
-<form class="form" data-enquiry novalidate aria-labelledby="${id}-title">
+<form class="form" data-enquiry action="/api/enquiry" method="post" novalidate aria-labelledby="${id}-title">
+  <div class="hp" aria-hidden="true"><label for="${id}-company">Company</label><input id="${id}-company" name="company" tabindex="-1" autocomplete="off"></div>
   <div class="grid g-2">
     <div class="field" data-field="name"><label for="${id}-name">${t('Your name', 'ನಿಮ್ಮ ಹೆಸರು')}</label><input class="input" id="${id}-name" name="name" autocomplete="name" required><span class="err" role="alert"></span></div>
     <div class="field" data-field="phone"><label for="${id}-phone">${t('Phone number', 'ದೂರವಾಣಿ ಸಂಖ್ಯೆ')}</label><input class="input" id="${id}-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required><span class="err" role="alert"></span></div>
@@ -218,9 +215,9 @@ export function enquiryForm(id = 'enquire', preset = 'membership') {
   <div class="field"><label for="${id}-msg">${t('Message', 'ಸಂದೇಶ')} <small>${t('(optional)', '(ಐಚ್ಛಿಕ)')}</small></label><textarea class="input" id="${id}-msg" name="message"></textarea></div>
   <div class="row between mt-s" style="align-items:center">
     <p class="form__note maxw" style="margin:0">${t('This is an enquiry, not a membership application. We will use your details only to reply.', 'ಇದು ವಿಚಾರಣೆ ಮಾತ್ರ, ಸದಸ್ಯತ್ವ ಅರ್ಜಿ ಅಲ್ಲ. ನಿಮ್ಮ ವಿವರಗಳನ್ನು ಉತ್ತರಿಸಲು ಮಾತ್ರ ಬಳಸುತ್ತೇವೆ.')} <a class="link" href="privacy.html">${t('Privacy', 'ಗೌಪ್ಯತೆ')}</a></p>
-    <button class="btn btn--orange" type="submit" data-magnetic>${t('Send Enquiry', 'ವಿಚಾರಣೆ ಕಳುಹಿಸಿ')}<span class="ic">${I.arrow}</span></button>
+    <button class="btn btn--orange" type="submit">${t('Send Enquiry', 'ವಿಚಾರಣೆ ಕಳುಹಿಸಿ')}<span class="ic">${I.arrow}</span></button>
   </div>
-  <p class="form__fail" role="alert" hidden style="color:#C0392B;font-weight:600">${t('Sorry, that did not send. Please call the club on ', 'ಕ್ಷಮಿಸಿ, ಕಳುಹಿಸಲಾಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಕ್ಲಬ್‌ಗೆ ಕರೆ ಮಾಡಿ: ')}<a href="${CLUB.phoneHref}">${CLUB.phoneDisplay}</a></p>
+  <p class="form__fail" role="alert" hidden>${t('Sorry, that did not send. Please call the club on ', 'ಕ್ಷಮಿಸಿ, ಕಳುಹಿಸಲಾಗಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಕ್ಲಬ್‌ಗೆ ಕರೆ ಮಾಡಿ: ')}<a href="${CLUB.phoneHref}">${CLUB.phoneDisplay}</a></p>
 </form>
 <div class="form-done" role="status">
   <div class="tick">${I.check}</div>
@@ -229,12 +226,11 @@ export function enquiryForm(id = 'enquire', preset = 'membership') {
 </div>`;
 }
 
-export function ctaBand({ en, kn, primary, secondary, tone = 'on-navy' }) {
+export function ctaBand({ en, kn, primary, secondary, tone = 'on-gray' }) {
   return `
-<section class="sheet mt-l"><div class="panel ${tone}">
+<section class="sheet"><div class="panel ${tone}">
   <div class="cta-band">
-    <span class="eyebrow">${t('Kosmos Club · Dharwad', 'ಕಾಸ್ಮಸ್ ಕ್ಲಬ್ · ಧಾರವಾಡ')}</span>
-    <h2 class="mt-s" data-split>${t(en, kn)}</h2>
+    <h2 data-split>${t(en, kn)}</h2>
     <div class="row">${primary}${secondary || ''}</div>
   </div>
 </div></section>`;

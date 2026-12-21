@@ -11,47 +11,22 @@ export const home = () => page({
   description: 'Kosmos Club near Court Circle, Dharwad: a members’ club since 1924 for table tennis, billiards, snooker, the gym and good company. Send an enquiry to join.',
   body: `
 <section class="hero">
-  <div class="hero__frame">
-    <div class="hero__media">${video('hero-rally.mp4', 'k-hero-hall.jpg', { id: 'heroVid' })}</div>
-    <div class="orbit" aria-hidden="true" style="width:min(70vw,900px);height:min(22vw,280px);left:48%;top:44%;--orx:min(35vw,450px);opacity:.5"></div>
-    <div class="hero__content">
-      <div>
-        <span class="chip chip--glass" data-reveal data-enter><span class="dot live"></span>${t('Members’ club · Court Circle, Dharwad', 'ಸದಸ್ಯರ ಕ್ಲಬ್ · ಕೋರ್ಟ್ ವೃತ್ತ, ಧಾರವಾಡ')}</span>
-        <h1 class="mt-s" data-split data-enter>${t('Kosmos Club, Dharwad. <em>Since 1924.</em>', 'ಕಾಸ್ಮಸ್ ಕ್ಲಬ್, ಧಾರವಾಡ. <em>1924 ರಿಂದ.</em>')}</h1>
-        <p class="hero__text" data-reveal data-enter>${t('Play table tennis, billiards and snooker, use the gym and meet good company near Court Circle.', 'ಕೋರ್ಟ್ ವೃತ್ತದ ಬಳಿ ಟೇಬಲ್ ಟೆನಿಸ್, ಬಿಲಿಯರ್ಡ್ಸ್ ಮತ್ತು ಸ್ನೂಕರ್ ಆಡಿ, ಜಿಮ್ ಬಳಸಿ ಮತ್ತು ಉತ್ತಮ ಒಡನಾಟ ಪಡೆಯಿರಿ.')}</p>
-        <div class="row hero__ctas" data-reveal data-enter>${btn('membership.html', 'Become a Member', 'ಸದಸ್ಯರಾಗಿ', { kind: 'btn--orange' })}${btn('contact.html', 'Visit the Club', 'ಕ್ಲಬ್‌ಗೆ ಭೇಟಿ ನೀಡಿ', { kind: 'btn--ghost', icon: I.pin })}</div>
+  <div class="wrap hero__text">
+    <p class="hero__eyebrow" data-reveal data-enter>${t('Members’ club · Court Circle, Dharwad', 'ಸದಸ್ಯರ ಕ್ಲಬ್ · ಕೋರ್ಟ್ ವೃತ್ತ, ಧಾರವಾಡ')}</p>
+    <h1 data-reveal data-enter>${t('Kosmos Club, Dharwad. <em>Since 1924.</em>', 'ಕಾಸ್ಮಸ್ ಕ್ಲಬ್, ಧಾರವಾಡ. <em>1924 ರಿಂದ.</em>')}</h1>
+    <p class="hero__lead" data-reveal data-enter>${t('Play table tennis, billiards and snooker, use the gym and meet good company near Court Circle.', 'ಕೋರ್ಟ್ ವೃತ್ತದ ಬಳಿ ಟೇಬಲ್ ಟೆನಿಸ್, ಬಿಲಿಯರ್ಡ್ಸ್ ಮತ್ತು ಸ್ನೂಕರ್ ಆಡಿ, ಜಿಮ್ ಬಳಸಿ ಮತ್ತು ಉತ್ತಮ ಒಡನಾಟ ಪಡೆಯಿರಿ.')}</p>
+    <div class="row hero__ctas" data-reveal data-enter>${btn('membership.html', 'Become a Member', 'ಸದಸ್ಯರಾಗಿ', { kind: 'btn--orange' })}${btn('contact.html', 'Visit the Club', 'ಕ್ಲಬ್‌ಗೆ ಭೇಟಿ ನೀಡಿ', { kind: 'btn--light' })}</div>
+  </div>
+  <div class="wrap hero__stage" data-reveal data-enter>
+    <div class="hero__media">
+      ${video('hero-rally.mp4', 'k-hero-hall.jpg', { id: 'heroVid' })}
+      <div class="hero__overlay">
+        <a class="hero__badge lg" href="events.html"><span><b>${t('72nd weekly table tennis league', '72ನೇ ವಾರದ ಟೇಬಲ್ ಟೆನಿಸ್ ಲೀಗ್')}</b><span>${t('Played 4 July 2026 · See results', '4 ಜುಲೈ 2026 · ಫಲಿತಾಂಶ ನೋಡಿ')}</span></span><span class="round-btn">${I.right}</span></a>
+        <button class="vid-toggle" type="button" data-video-toggle="#heroVid" aria-label="Pause or play background video"><span class="vt-pause">${I.pause}${t('Pause', 'ನಿಲ್ಲಿಸಿ')}</span><span class="vt-play" hidden>${I.play}${t('Play', 'ಪ್ಲೇ')}</span></button>
       </div>
-      <div class="hero__side" data-reveal data-enter>
-        <a class="glass" href="events.html" style="display:block">
-          <span class="chip chip--orange" style="font-size:.75rem;padding:5px 10px">${t('Weekly league', 'ವಾರದ ಲೀಗ್')}</span>
-          <h3 class="mt-s">${t('72nd weekly table tennis league', '72ನೇ ವಾರದ ಟೇಬಲ್ ಟೆನಿಸ್ ಲೀಗ್')}</h3>
-          <p>${t('Played 4 July 2026. See results and the next round.', '4 ಜುಲೈ 2026 ರಂದು ನಡೆಯಿತು. ಫಲಿತಾಂಶ ಮತ್ತು ಮುಂದಿನ ಸುತ್ತು ನೋಡಿ.')}</p>
-          <div class="row between"><span style="font-size:.8rem;font-weight:700">${t('Events and results', 'ಕಾರ್ಯಕ್ರಮ ಮತ್ತು ಫಲಿತಾಂಶ')}</span><span class="round-btn" style="width:40px;height:40px">${I.ne}</span></div>
-        </a>
-        <div class="glass">
-          <div class="row" style="margin:0;gap:14px">
-            <img src="assets/logo/kosmos-seal-white.svg" alt="" width="64" height="64" style="width:64px;height:64px">
-            <div><h3>${t('100 years and counting', '100 ವರ್ಷಗಳ ಪಯಣ')}</h3><p>${t('Centenary celebrated on 29 December 2024.', 'ಶತಮಾನೋತ್ಸವ 29 ಡಿಸೆಂಬರ್ 2024 ರಂದು ಆಚರಿಸಲಾಯಿತು.')}</p></div>
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="hero__giant" aria-hidden="true"><span>K</span><span>O</span><span>S</span><span>M</span><span>O</span><span>S</span></div>
-    <div class="hero__base">
-      <span class="scroll-cue"><i></i>${t('Scroll', 'ಕೆಳಗೆ ಸರಿಸಿ')}</span>
-      <button class="vid-toggle" type="button" data-video-toggle="#heroVid" aria-label="Pause or play background video"><span class="vt-pause">${I.pause}${t('Pause video', 'ವಿಡಿಯೋ ನಿಲ್ಲಿಸಿ')}</span><span class="vt-play" hidden>${I.play}${t('Play video', 'ವಿಡಿಯೋ ಪ್ಲೇ')}</span></button>
     </div>
   </div>
 </section>
-
-<div class="marquee" aria-label="Quick facts">
-  <div class="marquee__track">${[0, 1].map((k) => `<div class="marquee__item" ${k ? 'aria-hidden="true"' : ''}>
-    <span>${t('Founded in 1924', '1924 ರಲ್ಲಿ ಸ್ಥಾಪನೆ')}</span><i></i>
-    <span class="ol">${t('State ranking tournament host, 2024', 'ರಾಜ್ಯ ರ‍್ಯಾಂಕಿಂಗ್ ಟೂರ್ನಿ ಆತಿಥ್ಯ, 2024')}</span><i></i>
-    <span>${t('Weekly table tennis league', 'ವಾರದ ಟೇಬಲ್ ಟೆನಿಸ್ ಲೀಗ್')}</span><i></i>
-    <span class="ol">${t('Billiards · Snooker · Gym', 'ಬಿಲಿಯರ್ಡ್ಸ್ · ಸ್ನೂಕರ್ · ಜಿಮ್')}</span><i></i>
-    <span lang="kn" style="display:inline!important">ಕಾಸ್ಮಸ್ ಕ್ಲಬ್, ಧಾರವಾಡ</span><i></i></div>`).join('')}</div>
-</div>
 
 <section class="sec">
   <div class="wrap">
@@ -76,7 +51,7 @@ export const home = () => page({
   </div>
 </section>
 
-<section class="sheet"><div class="panel on-blue sec">
+<section class="sheet"><div class="panel on-gray sec">
   <div class="wrap">
     ${marker('B', 'Table tennis', 'ಟೇಬಲ್ ಟೆನಿಸ್')}
     <div class="grid g-12" style="align-items:end">
@@ -110,7 +85,7 @@ export const home = () => page({
   </div>
 </section>
 
-<section class="sheet"><div class="panel on-navy sec">
+<section class="sheet"><div class="panel on-gray sec">
   <div class="wrap">
     ${marker('D', 'Why join', 'ಏಕೆ ಸೇರಬೇಕು')}
     <h2 data-split class="maxw-m">${t('Four good reasons to <em>belong</em> here.', 'ಇಲ್ಲಿ <em>ಸೇರಲು</em> ನಾಲ್ಕು ಕಾರಣಗಳು.')}</h2>
@@ -125,7 +100,7 @@ export const home = () => page({
   </div>
 </div></section>
 
-<section class="sheet mt-l"><div class="panel on-ink sec">
+<section class="sheet mt-l"><div class="panel on-white sec">
   <div class="wrap">
     <div class="row between" style="align-items:end">
       <div>${marker('E', 'Latest news', 'ಇತ್ತೀಚಿನ ಸುದ್ದಿ')}<h2 data-split>${t('Results and what’s next.', 'ಫಲಿತಾಂಶ ಮತ್ತು ಮುಂದೇನು.')}</h2></div>
@@ -192,8 +167,8 @@ ${pageHero({ en: 'A century of play in Dharwad.', kn: 'ಧಾರವಾಡದಲ�
         <p class="muted" data-reveal>${tbc('Confirm the spelling of the founder’s name and add a short biography: who he was, and why the club was started.', 'ಸಂಸ್ಥಾಪಕರ ಹೆಸರಿನ ಕಾಗುಣಿತ ಖಚಿತಪಡಿಸಿ ಮತ್ತು ಕಿರು ಪರಿಚಯ ಸೇರಿಸಿ.')}</p>
       </div>
       <div class="span-5" data-reveal>
-        <div class="card" style="background:var(--navy);color:var(--cream);text-align:center;padding:40px 28px;border:0">
-          <img src="assets/logo/kosmos-seal-cream.svg" alt="" width="220" height="220" style="width:220px;margin-inline:auto">
+        <div class="card" style="background:#fff;text-align:center;padding:40px 28px">
+          <img src="assets/logo/kosmos-seal-ink.svg" alt="" width="220" height="220" style="width:220px;margin-inline:auto">
           <h3 class="mt-m">${t('Rao Bahadur Gopal Anantagiri', 'ರಾವ್ ಬಹದ್ದೂರ್ ಗೋಪಾಲ ಅನಂತಗಿರಿ')}</h3>
           <p class="muted mt-s">${t('The inspiration behind the club', 'ಕ್ಲಬ್‌ನ ಪ್ರೇರಣೆ')}</p>
           <p class="mt-s" style="font-size:.88rem">${tbc('Portrait photograph from the club', 'ಕ್ಲಬ್‌ನಿಂದ ಭಾವಚಿತ್ರ')}</p>
@@ -203,7 +178,7 @@ ${pageHero({ en: 'A century of play in Dharwad.', kn: 'ಧಾರವಾಡದಲ�
   </div>
 </section>
 
-<section class="htl on-sand" aria-label="Timeline">
+<section class="htl on-gray" aria-label="Timeline">
   <div class="htl__sticky">
     <div class="wrap" style="margin-bottom:28px">${marker('B', 'Timeline · 1924 to today', 'ಕಾಲರೇಖೆ · 1924 ರಿಂದ ಇಂದಿನವರೆಗೆ')}<h2 data-split>${t('One hundred years, one club.', 'ನೂರು ವರ್ಷ, ಒಂದು ಕ್ಲಬ್.')}</h2></div>
     <div class="htl__track">
@@ -232,7 +207,7 @@ ${pageHero({ en: 'A century of play in Dharwad.', kn: 'ಧಾರವಾಡದಲ�
   </div>
 </section>
 
-<section class="sheet"><div class="panel on-navy sec">
+<section class="sheet"><div class="panel on-gray sec">
   <div class="wrap center">
     ${marker('D', 'What the club stands for', 'ಕ್ಲಬ್‌ನ ಮೌಲ್ಯಗಳು')}
     <p class="quote" style="max-width:24ch;margin-inline:auto" data-reveal>${tbc('Two or three lines from the committee on what Kosmos Club stands for.', 'ಕಾಸ್ಮಸ್ ಕ್ಲಬ್‌ನ ಮೌಲ್ಯಗಳ ಬಗ್ಗೆ ಆಡಳಿತ ಮಂಡಳಿಯ ಎರಡು-ಮೂರು ಸಾಲುಗಳು.')}</p>
@@ -240,7 +215,7 @@ ${pageHero({ en: 'A century of play in Dharwad.', kn: 'ಧಾರವಾಡದಲ�
   </div>
 </div></section>
 
-${ctaBand({ en: 'Be part of the next hundred years.', kn: 'ಮುಂದಿನ ನೂರು ವರ್ಷಗಳ ಭಾಗವಾಗಿ.', primary: btn('membership.html', 'Become a Member', 'ಸದಸ್ಯರಾಗಿ', { kind: 'btn--orange' }), tone: 'on-ink' })}
+${ctaBand({ en: 'Be part of the next hundred years.', kn: 'ಮುಂದಿನ ನೂರು ವರ್ಷಗಳ ಭಾಗವಾಗಿ.', primary: btn('membership.html', 'Become a Member', 'ಸದಸ್ಯರಾಗಿ', { kind: 'btn--orange' }), tone: 'on-white' })}
 `,
 });
 
@@ -288,7 +263,7 @@ export const committeePage = () => page({
   </div>
 </section>
 
-<section class="sec on-paper">
+<section class="sec on-gray">
   <div class="wrap">
     <div class="row between" style="align-items:end">
       <div>${marker('B', 'Current committee', 'ಪ್ರಸ್ತುತ ಆಡಳಿತ ಮಂಡಳಿ')}<h2 data-split>${t('Office bearers and members.', 'ಪದಾಧಿಕಾರಿಗಳು ಮತ್ತು ಸದಸ್ಯರು.')}</h2></div>
@@ -316,7 +291,7 @@ export const committeePage = () => page({
   </div>
 </section>
 
-<section class="sheet"><div class="panel on-navy sec">
+<section class="sheet"><div class="panel on-gray sec">
   <div class="wrap grid g-12" style="align-items:center">
     <div class="span-7"><h2 data-split>${t('Write to the office, not to committee members’ phones.', 'ಆಡಳಿತ ಮಂಡಳಿ ಸದಸ್ಯರ ಫೋನ್‌ಗೆ ಅಲ್ಲ, ಕಚೇರಿಗೆ ಬರೆಯಿರಿ.')}</h2></div>
     <div class="span-5" data-reveal>
@@ -339,8 +314,6 @@ export const tableTennis = () => page({
   body: `
 ${pageHero({ en: 'Table tennis at Kosmos Club.', kn: 'ಕಾಸ್ಮಸ್ ಕ್ಲಬ್‌ನಲ್ಲಿ ಟೇಬಲ್ ಟೆನಿಸ್.', pen: 'Students and members train here every day, from young players to seniors over 50. The club has also hosted state-level tournaments.', pkn: 'ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ಸದಸ್ಯರು ಇಲ್ಲಿ ಪ್ರತಿದಿನ ಅಭ್ಯಾಸ ಮಾಡುತ್ತಾರೆ, ಯುವ ಆಟಗಾರರಿಂದ 50 ದಾಟಿದ ಹಿರಿಯರವರೆಗೆ. ಕ್ಲಬ್ ರಾಜ್ಯಮಟ್ಟದ ಟೂರ್ನಿಗಳಿಗೂ ಆತಿಥ್ಯ ವಹಿಸಿದೆ.', media: img('k-hero-hall.jpg', 'Two players rally in the sunlit table tennis hall', { eager: true }), chipEn: 'Table Tennis', chipKn: 'ಟೇಬಲ್ ಟೆನಿಸ್', big: 'TT', ctas: btn('#enquire', 'Ask About Training', 'ತರಬೇತಿ ಬಗ್ಗೆ ವಿಚಾರಿಸಿ', { kind: 'btn--orange' }) + wa('btn--ghost') })}
 
-<div class="marquee" aria-hidden="true" style="--dur:30s"><div class="marquee__track">${[0, 1].map(() => `<div class="marquee__item"><span>${t('Daily practice', 'ದೈನಂದಿನ ಅಭ್ಯಾಸ')}</span><i></i><span class="ol">${t('Weekly league', 'ವಾರದ ಲೀಗ್')}</span><i></i><span>${t('Juniors to over-50s', 'ಕಿರಿಯರಿಂದ 50 ದಾಟಿದವರವರೆಗೆ')}</span><i></i><span class="ol">${t('National-standard courts', 'ರಾಷ್ಟ್ರಮಟ್ಟದ ಗುಣಮಟ್ಟದ ಅಂಕಣ')}</span><i></i></div>`).join('')}</div></div>
-
 <section class="sec">
   <div class="wrap">
     ${marker('A', 'The courts', 'ಅಂಕಣಗಳು')}
@@ -359,7 +332,7 @@ ${pageHero({ en: 'Table tennis at Kosmos Club.', kn: 'ಕಾಸ್ಮಸ್ ಕ�
   </div>
 </section>
 
-<section class="sheet"><div class="panel on-blue sec">
+<section class="sheet"><div class="panel on-gray sec">
   <div class="wrap">
     ${marker('B', 'Training', 'ತರಬೇತಿ')}
     <div class="grid g-12">
@@ -367,9 +340,9 @@ ${pageHero({ en: 'Table tennis at Kosmos Club.', kn: 'ಕಾಸ್ಮಸ್ ಕ�
         <p class="lead mt-m" data-reveal>${t('Dozens of students and members train at the club’s sports complex every day.', 'ಕ್ಲಬ್‌ನ ಕ್ರೀಡಾ ಸಂಕೀರ್ಣದಲ್ಲಿ ಹತ್ತಾರು ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ಸದಸ್ಯರು ಪ್ರತಿದಿನ ಅಭ್ಯಾಸ ಮಾಡುತ್ತಾರೆ.')}</p>
         <div class="row mt-m" data-reveal>${btn('#enquire', 'Ask About Training', 'ತರಬೇತಿ ಬಗ್ಗೆ ವಿಚಾರಿಸಿ', { kind: 'btn--light' })}</div></div>
       <div class="span-6">
-        <dl class="ilist" data-reveal style="border-color:var(--line-on-dark)">
+        <dl class="ilist" data-reveal>
           ${[['Coach', 'ತರಬೇತುದಾರರು', 'Coach name and experience', 'ತರಬೇತುದಾರರ ಹೆಸರು ಮತ್ತು ಅನುಭವ'], ['Age groups', 'ವಯೋಮಾನ', 'Age groups', 'ವಯೋಮಾನ ಗುಂಪುಗಳು'], ['Days and times', 'ದಿನ ಮತ್ತು ಸಮಯ', 'Batch days and timings', 'ಬ್ಯಾಚ್ ದಿನ ಮತ್ತು ಸಮಯ'], ['Fees', 'ಶುಲ್ಕ', 'Fees, or “contact the office”', 'ಶುಲ್ಕ, ಅಥವಾ “ಕಚೇರಿ ಸಂಪರ್ಕಿಸಿ”'], ['Non-members', 'ಸದಸ್ಯರಲ್ಲದವರು', 'Whether non-members can join', 'ಸದಸ್ಯರಲ್ಲದವರು ಸೇರಬಹುದೇ']]
-            .map(([a, b, c, d]) => `<div style="border-color:var(--line-on-dark)"><dt>${t(a, b)}</dt><dd>${tbc(c, d)}</dd></div>`).join('')}
+            .map(([a, b, c, d]) => `<div><dt>${t(a, b)}</dt><dd>${tbc(c, d)}</dd></div>`).join('')}
         </dl>
       </div>
     </div>
@@ -395,7 +368,7 @@ ${pageHero({ en: 'Table tennis at Kosmos Club.', kn: 'ಕಾಸ್ಮಸ್ ಕ�
   </div>
 </section>
 
-<section class="sheet"><div class="panel on-ink sec">
+<section class="sheet"><div class="panel on-white sec">
   <div class="wrap">
     ${marker('D', 'Try a rally', 'ಒಂದು ರ‍್ಯಾಲಿ ಆಡಿ')}
     <div class="grid g-12" style="align-items:end">
@@ -404,7 +377,7 @@ ${pageHero({ en: 'Table tennis at Kosmos Club.', kn: 'ಕಾಸ್ಮಸ್ ಕ�
     </div>
     <div class="game mt-m" data-reveal>
       <canvas aria-label="Table tennis rally game"></canvas>
-      <div class="game__hud"><div><span class="eyebrow">${t('Rally', 'ರ‍್ಯಾಲಿ')}</span><div class="game__score">0</div></div><div style="text-align:right"><span class="eyebrow">${t('Best', 'ಉತ್ತಮ')}</span><div class="game__score game__best" style="font-size:2rem">0</div></div></div>
+      <div class="game__hud"><div><span class="eyebrow" style="font-size:.8125rem">${t('Rally', 'ರ‍್ಯಾಲಿ')}</span><div class="game__score">0</div></div><div style="text-align:right"><span class="eyebrow" style="font-size:.8125rem">${t('Best', 'ಉತ್ತಮ')}</span><div class="game__score game__best" style="font-size:2rem">0</div></div></div>
       <div class="game__overlay"><div>
         <h3>${t('Rally with Kosmos', 'ಕಾಸ್ಮಸ್ ಜೊತೆ ರ‍್ಯಾಲಿ')}</h3>
         <p class="game__msg" hidden>${t('You kept it going for <b data-n>0</b> shots. The real thing is better.', 'ನೀವು <b data-n-kn>0</b> ಹೊಡೆತ ಆಡಿದಿರಿ. ನಿಜವಾದ ಆಟ ಇನ್ನೂ ಚೆನ್ನ.')}</p>
@@ -427,7 +400,7 @@ ${pageHero({ en: 'Table tennis at Kosmos Club.', kn: 'ಕಾಸ್ಮಸ್ ಕ�
   </div>
 </section>
 
-<section class="sec on-paper">
+<section class="sec on-gray">
   <div class="wrap">
     ${marker('F', 'Our players', 'ನಮ್ಮ ಆಟಗಾರರು')}
     <div class="grid g-12" style="align-items:end"><div class="span-7"><h2 data-split>${t('Trained at Kosmos, ranked in Karnataka.', 'ಕಾಸ್ಮಸ್‌ನಲ್ಲಿ ತರಬೇತಿ, ಕರ್ನಾಟಕದಲ್ಲಿ ರ‍್ಯಾಂಕ್.')}</h2></div><div class="span-5"><p class="muted" data-reveal>${t('Many players trained at the club have been recognised at state and national level.', 'ಕ್ಲಬ್‌ನಲ್ಲಿ ತರಬೇತಿ ಪಡೆದ ಹಲವು ಆಟಗಾರರು ರಾಜ್ಯ ಮತ್ತು ರಾಷ್ಟ್ರಮಟ್ಟದಲ್ಲಿ ಗುರುತಿಸಿಕೊಂಡಿದ್ದಾರೆ.')}</p></div></div>
@@ -437,7 +410,7 @@ ${pageHero({ en: 'Table tennis at Kosmos Club.', kn: 'ಕಾಸ್ಮಸ್ ಕ�
   </div>
 </section>
 
-<section class="sheet" id="enquire"><div class="panel on-navy sec">
+<section class="sheet" id="enquire"><div class="panel on-gray sec">
   <div class="wrap grid g-12">
     <div class="span-5">
       ${marker('G', 'Enquiry', 'ವಿಚಾರಣೆ')}
@@ -445,7 +418,7 @@ ${pageHero({ en: 'Table tennis at Kosmos Club.', kn: 'ಕಾಸ್ಮಸ್ ಕ�
       <p class="lead mt-m muted" data-reveal>${t('Tell us who wants to play and their age. The club office will call you back.', 'ಯಾರು ಆಡಲು ಬಯಸುತ್ತಾರೆ ಮತ್ತು ಅವರ ವಯಸ್ಸು ತಿಳಿಸಿ. ಕ್ಲಬ್ ಕಚೇರಿ ನಿಮಗೆ ಕರೆ ಮಾಡುತ್ತದೆ.')}</p>
       <div class="row mt-m">${wa()}${btn(CLUB.phoneHref, 'Call the Club', 'ಕ್ಲಬ್‌ಗೆ ಕರೆ ಮಾಡಿ', { kind: 'btn--ghost', icon: I.phone })}</div>
     </div>
-    <div class="span-7"><div class="card" style="background:var(--cream);color:var(--ink)">${enquiryForm('tt', 'training')}</div></div>
+    <div class="span-7"><div class="card" style="background:#fff">${enquiryForm('tt', 'training')}</div></div>
   </div>
 </div></section>
 `,
